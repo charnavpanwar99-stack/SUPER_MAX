@@ -1,14 +1,15 @@
 from max import esp,AI,SDcard
 import os,sys,gc
 
+"You can also use gemini but i don't recommend it"
 W, H = 640, 480
-api_chatbot = "GROQ_API"
+api_chatbot = "YOUR_GROQ_API"
 url_chatbot = "https://api.groq.com/openai/v1/chat/completions"
 model_vision = "qwen/qwen3.8-27b"
 model_chatbot = "openai/gpt-oss-120b"
-api_search = "SERPER_DEV API"
+api_search = "YOUR_SERPER_DEV_API"
 url_search = "https://google.serper.dev/search"
-api_weather = "OPEN_WEATHER API"
+api_weather = "YOUR_OPEN_WEATHER_API"
 lon = xx.xxx
 lat = xx.xxx
 lang = "eng"
