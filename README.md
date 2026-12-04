@@ -11,4 +11,6 @@ MicroPython toolkit and firmware workflow for the **ESP32-S3 camera board**, com
 - **Board & Hardware Helpers (`esp` class in `SUPER_MAX.py`):** Sets CPU frequency to `240 MHz`, drives the onboard NeoPixel LED on pin `48`, starts Wi-Fi station or AP hotspot mode, syncs NTP time, formats local 12/24-hour time, date, and weekday (`local_time = 19800`), and reads ultrasonic distance (`trig`, `echo`).
 - **SD Card & Chat/Image Persistence (`SDcard` class in `SUPER_MAX.py`):** Mounts the SD card (`slot=1, width=1, sck=39, cmd=38, data=(40,)`), creates directories, increments/resets `/sd/counter.txt`, saves numbered `.jpg` files, and creates, appends, reads, or fetches the last lines of chat logs under `/sd/Chat/`.
 
-## Firmware & Flashing :- you also got firmware and commands
+## Firmware & Flashing
+
+Your firmware and all commands for flashing are inside "firmware"
