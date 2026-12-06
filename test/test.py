@@ -133,7 +133,7 @@ while True:
       print("ERROR:",reply)
       message.pop(1)
     elif str(reply) in "rate_limit_exceeded":
-      api_chatbot = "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"
+      api_chatbot = "YOUR_EXTRA_API_GROQ"
       print("Plz try again")
     else:
       gc.mem_free()
